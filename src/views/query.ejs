@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Query Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { max-width: 600px; margin: 40px auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        h2 { margin-top: 0; }
+        .field { margin-bottom: 10px; }
+        .label { font-weight: bold; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Query Details</h2>
+        <div class="field"><span class="label">Name:</span> <%= query.name %></div>
+        <div class="field"><span class="label">Email:</span> <%= query.email %></div>
+        <div class="field"><span class="label">Contact Number:</span> <%= query.contactNumber || query.mobileNumber %></div>
+        <div class="field"><span class="label">Company Name:</span> <%= query.companyName || '-' %></div>
+        <div class="field"><span class="label">City:</span> <%= query.city || '-' %></div>
+        <div class="field"><span class="label">Services Interested:</span> <%= query.servicesInterested.join(', ') %></div>
+        <div class="field"><span class="label">Source Website:</span> <%= query.sourceWebsite %></div>
+        <div class="field"><span class="label">Message:</span> <%= query.message || '-' %></div>
+        <div style="margin-top:20px;"><a href="/queries">Back to all queries</a></div>
+    </div>
+</body>
+</html>
